@@ -1,7 +1,5 @@
 <img src="banner_circuit.svg" width="100%" alt="Tarun Gandreti banner">
 
-<img src="profile.jpg" align="right" width="200" alt="Tarun Gandreti">
-
 ## 👋 About me
 
 EEE graduate (2024) with experience in Linux regression testing for AMD's AIE4 (via Taltech), now focusing on EV and embedded systems.
