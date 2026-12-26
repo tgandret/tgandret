@@ -1,4 +1,4 @@
-![Tarun Gandreti banner](banner.svg)
+<img src="banner_circuit.svg" width="100%" alt="Tarun Gandreti banner">
 
 <img src="profile.jpg" align="right" width="200" alt="Tarun Gandreti">
 
